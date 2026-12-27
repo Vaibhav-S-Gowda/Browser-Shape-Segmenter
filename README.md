@@ -1,4 +1,4 @@
-# Browser-Shape-Segmenter
+# Built a Browser Shape Segmenter
 
 > Shape Segmenter places a clean foreground mask beside each noisy circle or rectangle, so you can see the model separate the shape from isolated bright pixels in your browser.
 
