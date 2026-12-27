@@ -1,5 +1,9 @@
 # Browser-Shape-Segmenter
 
+## System Architecture
+
+![System Architecture](assets/system%20design.svg)
+
 ## End Goal
 > A synthetic image generator that creates noisy circles or rectangles with exact pixel masks.
 
