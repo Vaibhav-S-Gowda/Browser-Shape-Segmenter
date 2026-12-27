@@ -1,2 +1,10 @@
 # Browser-Shape-Segmenter
-A bright object is easy to spot until random white specks fill the picture. Separating the real shape from that clutter takes more than checking which spots look bright.
+
+## End Goal
+> A synthetic image generator that creates noisy circles or rectangles with exact pixel masks.
+
+> A trained segmentation CNN that uses neighboring pixels to suppress isolated bright noise. Its IoU score shows how closely the predicted mask matches the target.
+
+> A public browser demo on GitHub Pages where ONNX Runtime Web renders predicted masks through WebAssembly without a paid backend.
+
+> Add a confidence slider that shows how different decision thresholds change the predicted mask.
